@@ -1,0 +1,28 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Downloaded MediaPipe model (large binary, re-downloadable via script)
+models/*.task
+
+# Trained classifier artifacts (regenerate via train.py, or remove this
+# line if you want to commit a demo-ready model)
+models/*.pkl
+
+# Collected gesture dataset (personal recordings, regenerate via collect_data.py)
+data/*.csv
+
+# OS/editor junk
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Env secrets
+.env
